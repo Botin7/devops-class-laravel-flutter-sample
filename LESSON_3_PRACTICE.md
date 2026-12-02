@@ -1,4 +1,4 @@
-# DevOps 005 - Lesson 3 Practice
+# DevOps - Lesson 3 Practice
 
 ## I. Group Repo Owner
 1. Create a public repository named: **`devops-005-lesson-3`**
